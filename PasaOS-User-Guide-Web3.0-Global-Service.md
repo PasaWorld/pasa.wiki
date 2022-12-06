@@ -1,9 +1,13 @@
+# Pasa OS web3.0 Global Service
+# ## About PasaOS
+
+### PasaOS is a secure, credible, and distributed Web3.0 application, open-sourcedonGitHub, aiming to provide global applications for the development of the Web3ecosystem, including encryption field information, mining tools, cluster controlmanagement, encryption investment analysis, etc.
 
 # ##     How to pay?
 
 ## Create Lisence Payment:
 
- *  1.Select the solution (on the left side of Control Board) then click "Create Lisence" button on the control board.
+*     1.Select the solution (on the left side of Control Board) then click "Create Lisence" button on the control board.
 *     2.Input Your Email as the pasa os ID to create Lisence.
 *     3.Input Your BNB Smart Chain(BEP20) TrustWallet address for payment checking.
 *     4.Use your TrustWallet to Scan the address to pay,amount should not less than the payment notice.
