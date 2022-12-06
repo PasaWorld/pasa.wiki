@@ -1,4 +1,4 @@
-# Pasa OS web3.0 Global Service
+![](https://raw.githubusercontent.com/PasaWorld/pasa/main/img/apple-touch-icon.png)# Pasa OS web3.0 Global Service
 # ## About PasaOS
 
 ### PasaOS is a secure, credible, and distributed Web3.0 application, open-sourcedonGitHub, aiming to provide global applications for the development of the Web3ecosystem, including encryption field information, mining tools, cluster controlmanagement, encryption investment analysis, etc.
