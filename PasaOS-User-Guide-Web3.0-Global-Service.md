@@ -42,9 +42,18 @@
 
 ## 将Lisence导入PasaOS:
 
-* 1.付款后，您应复制Lisence和ID以保存，不要丢失，更不要将Lisence赠予他人，这样意味着对方活得您的面板控制权。 
+* 1.付款后，您应复制Lisence和ID以保存，不要丢失，更不要将Lisence赠予他人，这样意味着对方获得您的面板控制权。 
 * 2.运行Pasa.exe（windows）或./pasa&(linux)，请访问“http://127.0.0.1:8888/pasa/“或”http://localhost:8888/pasa/“，只接受http，不接受https。 
-* 3.单击“导入PasaOS Lisence”按钮，输入您的id（电子邮件）和Lisence。 注意：一个Lisence对应一个解决方案，服务是免费使用的，一个免费的LISENCE可以拥有一台本地设备及远程设备，如果添加数量超过此数量，PASA OS将不接受新的指令控制，请减少设备数量。如果您想使用免费Lisence，请直接创建并选择Free类型。设备数量说明：FREE / Basic / Ultra(2台设备 /6 台设备 / 无限设备)，Docker容器数量FREE / Basic / Ultra(无限容器 /无限容器 / 无限容器)，Pasa OS已为100，000+设备提供服务。免费版的Lisence,可以使用PASA OS的一切应用服务（Service）,不支持解决方案（Solution）,解决方案需要添加Pro或Basic版本的LISENCE,Pro及Basic版本可以使用Pasa OS的一切应用服务及应用解决方案。
+* 3.单击“导入PasaOS Lisence”按钮，输入您的id（电子邮件）和Lisence。 
+
+注意：
+一个Lisence对应一个解决方案，服务是免费使用的，一个免费的LISENCE可以拥有一台本地设备及远程设备，如果添加数量超过此数量，PASA OS将不接受新的指令控制，请减少设备数量。
+如果您想使用免费Lisence，请直接创建并选择Free类型。
+
+设备数量说明：   FREE / Basic / Ultra(2台设备 /6 台设备 / 无限设备)
+Docker容器数量：FREE / Basic / Ultra(无限容器 /无限容器 / 无限容器)
+
+Pasa OS已为100，000+设备提供服务。免费版的Lisence,可以使用PASA OS的一切应用服务（Service）,不支持解决方案（Solution）,解决方案需要添加Pro或Basic版本的LISENCE,Pro及Basic版本可以使用Pasa OS的一切应用服务及应用解决方案。
     
 * 请不要将您的许可证发送给任何人，并应将其保存在安全的地方，否则您可能会损失您的金钱或开采的代币。Pasa所有指令是公开透明的(详细可history查看实际执行脚本的原始代码)，Pasa是一个WEB3.0的本地应用，只有您泄露Pasa身份ID及加密Lisence情况下才可能丢失token，因此为了您的设备安全请注意保存好您的Lisence并且不要使用别人提供的Lisence，Pasa团队不会主动联络您或向您获取id及Lisence。 
 
