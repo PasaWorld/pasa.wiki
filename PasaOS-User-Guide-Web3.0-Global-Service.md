@@ -4,6 +4,9 @@
 
  PasaOS is a secure, credible, and distributed Web3.0 application, open-sourcedonGitHub, aiming to provide global applications for the development of the Web3ecosystem, including encryption field information, mining tools, cluster controlmanagement, encryption investment analysis, etc.
 
+Telegram : 
+https://t.me/aleopasa
+
 ## How to pay?
 
 ## Create Lisence Payment:
